@@ -1,0 +1,15 @@
+﻿  pictruebutton.cpp
+  pictruecntroller.cpp
+  pictrueitem.cpp
+  pictrueview.cpp
+  pictruewidget.cpp
+  GraphicsPictrue.cpp
+C:\Users\asewd\Documents\VSProjects\GraphicsPictrue - 副本 (2)\GraphicsPictrue\pictruebutton.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+C:\Users\asewd\Documents\VSProjects\GraphicsPictrue - 副本 (2)\GraphicsPictrue\pictruewidget.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 (编译源文件 pictruewidget.cpp)
+C:\Users\asewd\Documents\VSProjects\GraphicsPictrue - 副本 (2)\GraphicsPictrue\pictrueitem.cpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+  moc_pictrueview.cpp
+  moc_pictrueitem.cpp
+  moc_pictruebutton.cpp
+  moc_pictruecntroller.cpp
+    正在创建库 C:\Users\asewd\Documents\VSProjects\GraphicsPictrue - 副本 (2)\x64\lib\Debug\GraphicsPictrue.lib 和对象 C:\Users\asewd\Documents\VSProjects\GraphicsPictrue - 副本 (2)\x64\lib\Debug\GraphicsPictrue.exp
+  GraphicsPictrue.vcxproj -> C:\Users\asewd\Documents\VSProjects\GraphicsPictrue - 副本 (2)\x64\lib\Debug\GraphicsPictrue.dll
