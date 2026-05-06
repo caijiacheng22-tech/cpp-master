@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32602.215
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ScrollPictrue", "ScrollPictrue\ScrollPictrue.vcxproj", "{FFB76551-01D8-43B6-B923-6EF68C93F439}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GraphicsPictrue", "GraphicsPictrue\GraphicsPictrue.vcxproj", "{17DA1956-7E4B-4E0D-A073-7F8E4A20FB72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFB76551-01D8-43B6-B923-6EF68C93F439}.Debug|x64.ActiveCfg = Debug|x64
+		{FFB76551-01D8-43B6-B923-6EF68C93F439}.Debug|x64.Build.0 = Debug|x64
+		{FFB76551-01D8-43B6-B923-6EF68C93F439}.Release|x64.ActiveCfg = Release|x64
+		{FFB76551-01D8-43B6-B923-6EF68C93F439}.Release|x64.Build.0 = Release|x64
+		{17DA1956-7E4B-4E0D-A073-7F8E4A20FB72}.Debug|x64.ActiveCfg = Debug|x64
+		{17DA1956-7E4B-4E0D-A073-7F8E4A20FB72}.Debug|x64.Build.0 = Debug|x64
+		{17DA1956-7E4B-4E0D-A073-7F8E4A20FB72}.Release|x64.ActiveCfg = Release|x64
+		{17DA1956-7E4B-4E0D-A073-7F8E4A20FB72}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2C9E551E-E38E-4A97-8AA2-D19B30F4A23F}
+	EndGlobalSection
+EndGlobal
